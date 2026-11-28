@@ -37,7 +37,7 @@
     },
     "ACTIONS": {
       "DOWNLOAD": "Download",
-      "COPY": "Url kopieren"
+      "COPY": "URL kopieren"
     }
   },
   "SHARE": {
@@ -132,10 +132,10 @@
     "COPY_EMBED_CODE": "Embed Code kopieren",
     "DOWNLOAD_EPISODE": "Episode herunterladen",
     "SELECT_EPISODE_FILETYPE": "Dateityp der Episode auswählen",
-    "COPY_DOWNLOAD_URL": "Download Url kopieren",
+    "COPY_DOWNLOAD_URL": "Download-URL kopieren",
     "SET_VOLUME_IN_PERCENT": "Lautheit in Prozent anpassen",
     "DOWNLOAD_FILE": "Datei herunterladen: {url}",
-    "COPY_FILE": "Url {url} in Zwischenablage legen",
+    "COPY_FILE": "URL {url} in die Zwischenablage legen",
     "PLAYLIST_ENTRY": "Episode {title} abspielen",
     "TAB_TRIGGER": {
       "SHOWNOTES": "Shownotes",
@@ -173,7 +173,7 @@
     "SHARE_EMBED_CODE": "Embed Code",
     "VOLUME_CONTROL": "Lautheitregelung anzeigen",
     "SPEED_CONTROL": "Abspielgeschwindigkeit auf {speed}% setzen",
-    "SUBSCRIBE_BUTTON": "Podcast abbonieren"
+    "SUBSCRIBE_BUTTON": "Podcast abonnieren"
   },
   "LIVE": "LIVE"
 }

@@ -6,17 +6,17 @@ export default {
     REDIRECT_LINK: 'klicken Sie bitte hier.',
     DOWNLOAD_APP: 'Oder laden Sie die App herunter:',
     COPY_MESSAGE: 'Folgende URL kopieren und in eine Podcast- oder RSS-App der Wahl einfügen.',
-    COPY_URL: 'Url kopieren'
+    COPY_URL: 'URL kopieren'
   },
   MESSAGES: {
     COPIED: 'kopiert!'
   },
   A11Y: {
-    CLIENT: 'Abbonieren bei {title}',
+    CLIENT: 'Abonnieren bei {title}',
     CLOSE: 'schließen',
     BACK: 'Zurück zur Übersicht',
     DOWNLOAD_APP: 'Anwendung herunterladen',
-    COPY_FEED: 'Podcast Feed kopieren',
-    FEED: 'Podcast Feed'
+    COPY_FEED: 'Podcast-Feed kopieren',
+    FEED: 'Podcast-Feed'
   }
 }
